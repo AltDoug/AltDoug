@@ -1,43 +1,8 @@
 {
  "user": "AltDoug",
- "fetched_at": "2026-12-26T06:26:29Z",
+ "fetched_at": "2026-12-27T06:26:55Z",
  "source": "graphql",
  "days": [
-  {
-   "date": "2025-12-21",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-22",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-27",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-28",
    "count": 0,
@@ -1855,11 +1820,16 @@
   },
   {
    "date": "2026-12-26",
-   "count": 13,
+   "count": 108,
+   "level": 2
+  },
+  {
+   "date": "2026-12-27",
+   "count": 7,
    "level": 1
   }
  ],
- "total": 10976,
- "longest_streak": 99,
- "current_streak": 99
+ "total": 11078,
+ "longest_streak": 100,
+ "current_streak": 100
 }
